@@ -2,13 +2,13 @@ export const SITE = {
   name: 'ailegalguard.com',
   title: 'ailegalguard.com | Premium Domain for Sale | AI Legal Guard',
   description:
-    'ailegalguard.com is for sale at $100,000 — a premium .com domain for AI law, compliance and legal protection. Escrow-protected transfer. Buy now or make an offer.',
+    'ailegalguard.com is for sale (serious offers considered) — a .com domain for AI law, compliance and legal protection. Escrow-protected transfer. Serious offers considered.',
   url: 'https://ailegalguard.com/',
   locale: 'en_US',
   acquisitionEmail: 'sales@desertrich.com',
   updated: '2026-10-09',
   price: '100000.00',
-  priceDisplay: '$100,000',
+  priceDisplay: 'Serious offers considered',
   currency: 'USD',
 } as const;
 
@@ -19,9 +19,9 @@ export const ACQUISITION_MAILTO = `mailto:${SITE.acquisitionEmail}?subject=${enc
 )}`;
 
 export const BUY_MAILTO = `mailto:${SITE.acquisitionEmail}?subject=${encodeURIComponent(
-  `${SITE.name} — Buy Now @ ${SITE.priceDisplay}`,
+  `${SITE.name} — Offer`,
 )}&body=${encodeURIComponent(
-  `Hello,\n\nI would like to purchase ailegalguard.com at the listed price of ${SITE.priceDisplay} USD. Please send payment and transfer instructions.\n\nRegistra (name): \n\n— `,
+  `Hello,\n\nI would like to make an offer on ailegalguard.com. Please let me know how to proceed via escrow.\n\nRegistra (name): \n\n— `,
 )}`;
 
 export const OFFER_MAILTO = `mailto:${SITE.acquisitionEmail}?subject=${encodeURIComponent(
@@ -42,7 +42,7 @@ export const FAQ: FaqItem[] = [
   },
   {
     q: `What is the asking price?`,
-    a: `The listed price is ${SITE.priceDisplay} USD, one-time, with no renewal fees owed to us. The price covers the domain name itself and the transfer of full ownership to you.`,
+    a: `Serious offers are considered as a one-time acquisition with no renewal fees owed to us. The price covers the domain name itself and the transfer of full ownership to you.`,
   },
   {
     q: 'How does the purchase and transfer actually work?',

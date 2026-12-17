@@ -41,65 +41,10 @@ const baseJsonLd: Record<string, unknown>[] = [
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: `${SITE.name} — Premium Domain Name`,
-    description:
-      'The definitive domain for AI-related legal issues. The first name professionals type when they need trusted guidance on AI law, compliance, and protection.',
+    '@type': 'Thing',
+    name: SITE.name,
     url: SITE.url,
-    category: 'Domain Name',
-    brand: {
-      '@type': 'Brand',
-      name: SITE.name,
-    },
-    offers: {
-      '@type': 'Offer',
-      url: SITE.url,
-      price: SITE.price,
-      priceCurrency: SITE.currency,
-      availability: 'https://schema.org/InStock',
-      priceValidUntil: '2027-12-31',
-      itemCondition: 'https://schema.org/NewCondition',
-      seller: {
-        '@type': 'Organization',
-        name: 'Desert Rich',
-        email: SITE.acquisitionEmail,
-      },
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-        returnMethod: 'https://schema.org/ReturnByMail',
-        applicableCountry: 'US',
-        merchantReturnDays: 0,
-      },
-      shippingDetails: {
-        '@type': 'OfferShippingDetails',
-        shippingRate: {
-          '@type': 'MonetaryAmount',
-          value: 0,
-          currency: 'USD',
-        },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          handlingTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 1,
-            maxValue: 3,
-            unitCode: 'DAY',
-          },
-          transitTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 0,
-            unitCode: 'DAY',
-          },
-        },
-        shippingDestination: {
-          '@type': 'DefinedRegion',
-          addressCountry: 'US',
-        },
-      },
-    },
-    image: [OG_IMAGE],
+    description: SITE.description,
   },
   {
     '@context': 'https://schema.org',
