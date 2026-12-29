@@ -48,8 +48,8 @@ const baseJsonLd: Record<string, unknown>[] = [
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Desert Rich',
+    '@type': 'Thing',
+    name: SITE.name,
     url: SITE.url,
     logo: OG_IMAGE,
     email: SITE.acquisitionEmail,
@@ -73,7 +73,7 @@ const jsonLd = [...baseJsonLd, ...extraJsonLd];
 <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
 <meta name="google-site-verification" content="5TmoSuyFlzGNQTuF6BGHDqo82EQV7tSiiDFOV_mv3Fg" />
 <meta name="theme-color" content="#0a0a0f" />
-<meta name="author" content="Desert Rich" />
+<meta name="author" content={SITE.name} />
 
 <!-- Self-hosted fonts: preload the two faces used above the fold -->
 <link

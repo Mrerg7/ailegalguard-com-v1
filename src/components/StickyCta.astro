@@ -9,13 +9,13 @@ import { BUY_MAILTO, SITE } from '../consts';
 >
   <div class="flex items-center gap-3 px-4 py-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))]">
     <div class="min-w-0 flex-1">
-      <p class="truncate text-[11px] uppercase tracking-[1.5px] text-white/45">Asking price</p>
+      <p class="truncate text-[11px] uppercase tracking-[1.5px] text-white/45">Domain for sale</p>
       <p class="truncate text-lg font-semibold leading-tight">
         {SITE.priceDisplay}
       </p>
     </div>
     <a
-      href="/#inquire"
+      href={BUY_MAILTO}
       class="tap px-4 rounded-2xl border border-white/20 text-sm font-semibold text-white/80 no-underline whitespace-nowrap"
     >
       Offer
@@ -24,7 +24,7 @@ import { BUY_MAILTO, SITE } from '../consts';
       href={BUY_MAILTO}
       class="tap px-5 rounded-2xl gradient-cta text-sm font-bold text-[#0a0a0f] no-underline whitespace-nowrap shadow-lg shadow-[#22f5ff]/20"
     >
-      Buy Now
+      Make an Offer
     </a>
   </div>
 </section>

@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { ACQUISITION_MAILTO, BUY_MAILTO, FAQ, SITE } from '../consts';
+import { ACQUISITION_MAILTO, BUY_MAILTO, OFFER_MAILTO, FAQ, SITE } from '../consts';
 import { getCollection } from 'astro:content';
 
 const siteData = await getCollection('site');
@@ -82,7 +82,7 @@ const faqJsonLd: Record<string, unknown>[] = [
           <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 8.944 11.922a12.024 12.024 0 01-4.462-8.968" />
           </svg>
-          <span>Escrow.com protected</span>
+          <span>Escrow protected</span>
         </li>
         <li class="flex items-center gap-x-2">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-[#22f5ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -317,13 +317,13 @@ const faqJsonLd: Record<string, unknown>[] = [
               <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
               </svg>
-              <span>Escrow.com protected transaction</span>
+              <span>Escrow-protected transaction</span>
             </li>
             <li class="flex items-center gap-x-2 text-white/70">
               <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
               </svg>
-              <span>No renewals, no lease, no middlemen</span>
+              <span>No renewals, no middlemen</span>
             </li>
           </ul>
         </div>
@@ -366,93 +366,21 @@ const faqJsonLd: Record<string, unknown>[] = [
     <div class="max-w-2xl mx-auto px-6">
       <div class="text-center mb-10">
         <h2 class="text-3xl font-semibold tracking-tight sm:text-4xl">Ready to own the AI Legal Guard?</h2>
-        <p class="mt-3 text-white/70">Submit your inquiry. We respond personally to serious buyers within 24 hours.</p>
+        <p class="mt-3 text-white/70">Email your offer. We respond personally to serious buyers within 24 hours.</p>
       </div>
 
-      <!-- Form -->
-      <form id="inquiry-form" class="glass rounded-3xl p-6 sm:p-8 md:p-10 border border-white/10 space-y-6">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div>
-            <label for="name" class="block text-xs tracking-widest font-medium text-white/60 mb-1.5">FULL NAME</label>
-            <input type="text" id="name" name="name" required autocomplete="name"
-                   class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 min-h-[52px] text-white placeholder:text-white/40" />
-          </div>
-          <div>
-            <label for="email" class="block text-xs tracking-widest font-medium text-white/60 mb-1.5">EMAIL ADDRESS</label>
-            <input type="email" id="email" name="email" required autocomplete="email"
-                   class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 min-h-[52px] text-white placeholder:text-white/40" />
-          </div>
-        </div>
-
-        <div>
-          <label for="org" class="block text-xs tracking-widest font-medium text-white/60 mb-1.5">ORGANIZATION OR INTENDED USE (OPTIONAL)</label>
-          <input type="text" id="org" name="organization" autocomplete="organization"
-                 class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 min-h-[52px] text-white placeholder:text-white/40" />
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div>
-            <label for="offer" class="block text-xs tracking-widest font-medium text-white/60 mb-1.5">YOUR OFFER (OPTIONAL)</label>
-            <div class="relative">
-              <span class="absolute left-5 top-1/2 -translate-y-1/2 text-white/40" aria-hidden="true">$</span>
-              <input type="text" id="offer" name="offer" inputmode="numeric" placeholder="100000"
-                     class="form-input w-full bg-white/5 border border-white/15 rounded-2xl pl-8 pr-5 min-h-[52px] text-white placeholder:text-white/40" />
-            </div>
-          </div>
-          <div>
-            <label for="timeline" class="block text-xs tracking-widest font-medium text-white/60 mb-1.5">TIMELINE</label>
-            <select id="timeline" name="timeline" class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 min-h-[52px] text-white appearance-none">
-              <option value="" class="bg-[#1a1a2e]">Select preferred timeline</option>
-              <option value="immediate" class="bg-[#1a1a2e]">Immediate (within 7 days)</option>
-              <option value="2weeks" class="bg-[#1a1a2e]">Within 2 weeks</option>
-              <option value="month" class="bg-[#1a1a2e]">Within 30 days</option>
-              <option value="flexible" class="bg-[#1a1a2e]">Flexible / exploring</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label for="message" class="block text-xs tracking-widest font-medium text-white/60 mb-1.5">MESSAGE OR QUESTIONS</label>
-          <textarea id="message" name="message" rows="4" placeholder="What is your vision for ailegalguard.com?"
-                    class="form-input w-full bg-white/5 border border-white/15 rounded-3xl px-5 py-4 text-white placeholder:text-white/40 resize-y min-h-[120px]"></textarea>
-        </div>
-
-        <!-- Honeypot: invisible to humans, catches naive bots -->
-        <div class="hidden" aria-hidden="true">
-          <label for="website">Leave this field empty</label>
-          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
-        </div>
-
-        <button type="submit" id="inquiry-submit"
-                class="tap w-full rounded-3xl gradient-cta font-semibold text-[#0a0a0f] text-lg tracking-[-0.2px] active:scale-[0.985] transition-all hover:brightness-105 border-0 cursor-pointer">
-          Submit Secure Inquiry
-        </button>
-
-        <p id="form-status" role="status" aria-live="polite" class="hidden text-center text-sm text-rose-300"></p>
-
-        <p class="text-center text-[11px] text-white/50 tracking-wide">
+      <!-- Offer by email -->
+      <div class="glass rounded-3xl p-6 sm:p-8 md:p-10 border border-white/10 text-center">
+        <p class="text-white/70">Email your offer, intended use, and timeline. We respond personally to serious buyers within 24 hours.</p>
+        <a href={OFFER_MAILTO}
+           class="tap mt-6 inline-flex w-full items-center justify-center rounded-3xl gradient-cta font-semibold text-[#0a0a0f] text-lg tracking-[-0.2px] active:scale-[0.985] transition-all hover:brightness-105 no-underline">
+          Email an Offer for ailegalguard.com
+        </a>
+        <p class="mt-5 text-center text-[11px] text-white/50 tracking-wide">
           Your information is kept confidential and never sold.
           <a href="/privacy/" class="underline underline-offset-2 hover:text-white/75">Privacy policy</a>.
           Transactions protected via escrow.
         </p>
-      </form>
-
-      <!-- Success Message (hidden by default) -->
-      <div id="success-message" class="hidden mt-6 glass rounded-3xl p-8 border border-emerald-400/30 text-center">
-        <div class="mx-auto w-14 h-14 rounded-full bg-emerald-400/10 flex items-center justify-center mb-5">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
-          </svg>
-        </div>
-        <h3 class="text-2xl font-semibold tracking-tight mb-2">Inquiry Received</h3>
-        <p class="text-white/70 max-w-xs mx-auto">Thank you. A member of our team will personally respond within 24 hours to discuss next steps.</p>
-        <div class="mt-6 flex flex-col items-center gap-3">
-          <a href={BUY_MAILTO} class="tap px-7 rounded-2xl bg-white font-semibold text-[#0a0a0f] no-underline">
-            Or email sales@desertrich.com directly
-          </a>
-          <button type="button" id="reset-inquiry"
-                  class="text-sm font-medium text-white/60 hover:text-white bg-transparent border-0 underline underline-offset-4 cursor-pointer min-h-[48px]">Submit another inquiry</button>
-        </div>
       </div>
 
       <p class="mt-6 text-center text-sm text-white/50">
@@ -462,86 +390,3 @@ const faqJsonLd: Record<string, unknown>[] = [
     </div>
   </section>
 </BaseLayout>
-
-<script>
-  const form = document.getElementById('inquiry-form') as HTMLFormElement;
-  const successMsg = document.getElementById('success-message');
-  const status = document.getElementById('form-status');
-  const submitBtn = document.getElementById('inquiry-submit') as HTMLButtonElement;
-  const DEFAULT_LABEL = 'Submit Secure Inquiry';
-
-  const setError = (message: string) => {
-    if (!status) return;
-    status.textContent = message;
-    status.classList.remove('hidden');
-  };
-
-  form?.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    status?.classList.add('hidden');
-
-    const data = new FormData(form);
-    const payload = {
-      type: 'inquiry',
-      name: String(data.get('name') ?? '').trim(),
-      email: String(data.get('email') ?? '').trim(),
-      organization: String(data.get('organization') ?? ''),
-      offer: String(data.get('offer') ?? ''),
-      timeline: String(data.get('timeline') ?? ''),
-      message: String(data.get('message') ?? ''),
-      website: String(data.get('website') ?? ''),
-      elapsed: Math.round(performance.now()),
-      path: location.pathname,
-    };
-
-    if (!payload.email || !payload.name) {
-      setError('Please add your name and a valid email address.');
-      return;
-    }
-
-    const original = submitBtn.innerHTML;
-    submitBtn.innerHTML = 'Sending…';
-    submitBtn.disabled = true;
-
-    try {
-      const response = await fetch('/api/inquiry', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
-
-      if (!response.ok && response.status !== 201) {
-        if (response.status === 429) throw new Error('rate_limited');
-        throw new Error('request_failed');
-      }
-
-      form.style.display = 'none';
-      successMsg?.classList.remove('hidden');
-      successMsg?.classList.add('block');
-      successMsg?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    } catch (error) {
-      const rateLimited = (error as Error).message === 'rate_limited';
-      setError(
-        rateLimited
-          ? 'Too many attempts from this device. Please email sales@desertrich.com directly.'
-          : 'We could not send your inquiry. Please email sales@desertrich.com — the direct address always works.',
-      );
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = original;
-    }
-  });
-
-  document.getElementById('reset-inquiry')?.addEventListener('click', () => {
-    successMsg?.classList.add('hidden');
-    successMsg?.classList.remove('block');
-    if (form) {
-      form.style.display = 'block';
-      form.reset();
-    }
-    if (submitBtn) {
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = DEFAULT_LABEL;
-    }
-    status?.classList.add('hidden');
-  });
-</script>

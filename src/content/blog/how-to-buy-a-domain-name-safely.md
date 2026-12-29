@@ -16,7 +16,7 @@ This is the checklist we walk every serious buyer through.
 
 If someone asks you to send funds directly — by wire, crypto, gift cards, or "friends and family" payment — before the domain has been verified and the transfer process started, that is the single most common way buyers lose money.
 
-Use a licensed escrow service. [Escrow.com](https://www.escrow.com) is the industry standard for domain transactions; some registrars and marketplaces run their own escrow or a payment-hold equivalent. The mechanics that matter:
+Use a licensed escrow service. An escrow provider chosen by buyer and seller is the standard for domain transactions; some registrars and marketplaces run their own escrow or a payment-hold equivalent. The mechanics that matter:
 
 - **Your funds sit with the escrow agent, not the seller.**
 - **The domain is pushed or transferred to your account before the seller is paid**, or the transaction is structured as a simultaneous exchange through the agent.
@@ -28,7 +28,7 @@ If a seller refuses escrow and the price is more than you would comfortably lose
 
 Ask for proof of control. Any one of these is sufficient:
 
-- The domain is listed for sale **on the registrar's own marketplace** under their account (Afternic, Sedo, GoDaddy, Porkbun and others show verified ownership).
+- The domain is listed for sale **on the registrar's own marketplace** under their account (registrar and marketplace listings show verified ownership).
 - They can produce a **recent registrar screenshot showing the exact domain** in their account.
 - They can **add a TXT record** you specify, or point a temporary subdomain to a server you control.
 

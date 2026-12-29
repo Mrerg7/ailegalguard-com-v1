@@ -3,7 +3,6 @@ import SEO from '../components/SEO.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import StickyCta from '../components/StickyCta.astro';
-import ExitIntent from '../components/ExitIntent.astro';
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
 
@@ -46,7 +45,6 @@ const { disclaimer } = siteData[0]?.data ?? { disclaimer: '' };
     </main>
     <Footer disclaimer={disclaimer} />
     <StickyCta />
-    <ExitIntent />
   </body>
   <script>
     // Progressive scroll-reveal: elements start visible if IntersectionObserver

@@ -34,13 +34,13 @@ const jsonLd: Record<string, unknown>[] = [
     inLanguage: 'en-US',
     mainEntityOfPage: new URL(canonicalPath, SITE.url).href,
     author: {
-      '@type': 'Organization',
-      name: 'Desert Rich',
+      '@type': 'Thing',
+      name: SITE.name,
       url: SITE.url,
     },
     publisher: {
-      '@type': 'Organization',
-      name: 'Desert Rich',
+      '@type': 'Thing',
+      name: SITE.name,
       url: SITE.url,
     },
     keywords: post.data.tags.join(', '),
