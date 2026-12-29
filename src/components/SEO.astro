@@ -48,6 +48,14 @@ const baseJsonLd: Record<string, unknown>[] = [
   },
   {
     '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: canonical,
+    isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+  },
+  {
+    '@context': 'https://schema.org',
     '@type': 'Thing',
     name: SITE.name,
     url: SITE.url,
